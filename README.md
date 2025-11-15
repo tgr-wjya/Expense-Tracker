@@ -119,16 +119,14 @@ I built an expense tracker CLI because I wanted to understand `.map` before movi
 
 <div align=center>
 
-_"Tegar Wijaya Kusuma - Backend Engineer"_
+_Tegar Wijaya Kusuma - Backend Engineer_
 
 **[My Profile](https://github.com/tgr-wjya)** | **[My Website](https://tgr-wjya.github.io/)**
 
 _13 - 14 November 2025_
 
-_"My Journey To Mastering JavaScript/TypeScript"_
+_My Journey To Mastering JavaScript/TypeScript_
 
-**[<- Previous: CSV Parser]()** | **[Next: Weather API CLI ->]()**
-
-// TODO: Remind me to add the link here later
+**[<- Previous: CSV Parser](https://github.com/tgr-wjya/csv-parser)** | **[Next: Weather API CLI ->](https://github.com/tgr-wjya/weather-cli)**
 
 </div>
